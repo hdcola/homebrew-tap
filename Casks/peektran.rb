@@ -1,6 +1,6 @@
 cask "peektran" do
-  version "0.1.1"
-  sha256 "5eb89f91b5f09b727110cdfd5977f851d673b4a02d996277042480a9ff6eafb2"
+  version "0.2.0"
+  sha256 "aa1d37dccc410c2638499881f0f03a4f2ea324d6d1980b21776db33d807cb0a7"
 
   url "https://github.com/hdcola/PeekTran/releases/download/v#{version}/PeekTran-#{version}.dmg"
   name "PeekTran"
@@ -15,6 +15,9 @@ cask "peektran" do
   depends_on macos: :tahoe
 
   app "PeekTran.app"
+
+  # PeekTran is a menu-bar app that is usually running: quit it before removing it.
+  uninstall quit: "org.hdcola.peektran"
 
   zap trash: [
     "~/Library/Application Support/PeekTran",
