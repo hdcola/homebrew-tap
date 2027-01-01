@@ -1,6 +1,6 @@
 cask "peektran" do
-  version "0.7.0"
-  sha256 "2ab80a4f7f4012de4ac46a23dc4a752ef0ec79c2fdd628113ab0bc25c18bbe1f"
+  version "0.8.0"
+  sha256 "343e3a364d7793741cd421ed7828b6c054df02751ed8b5fc5cfe3c92020edaec"
 
   url "https://github.com/hdcola/PeekTran/releases/download/v#{version}/PeekTran-#{version}.dmg"
   name "PeekTran"
